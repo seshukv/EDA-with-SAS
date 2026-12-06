@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-06T15:20:39.313478Z",
+  "_captured_run_id": "r_002892cd26b3494d95e20b705d033fc3",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: CUSTOM.AAC_2016 data set was successfully created.",
+    "NOTE: CUSTOM.AAC_2021 data set was successfully created.",
+    "NOTE: PROC SGPLOT output written to: ./ods_output/sgplot7.svg"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

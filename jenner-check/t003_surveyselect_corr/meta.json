@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_surveyselect_corr",
+  "source_file": "Code/EDA_code.sas",
+  "source_blob_sha": "78d700c1c644bc4de9a2829b5a91074798202fe6",
+  "source_commit": "c29f1728750b59f2ea88499e7400c251250fbf18",
+  "notes": "Same import and cleaning steps, followed by the stratified systematic PROC SURVEYSELECT samples per year, the merged sample, the AQI category VBAR and PROC CORR of AQI with Year. Data: sample CSVs; paths redirected. The DateLT regression scatterplot is not part of this bundle."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_import_and_clean",
+  "source_file": "Code/EDA_code.sas",
+  "source_blob_sha": "78d700c1c644bc4de9a2829b5a91074798202fe6",
+  "source_commit": "c29f1728750b59f2ea88499e7400c251250fbf18",
+  "notes": "Imports the six yearly PM2.5 CSVs (renames, merge into aac_master), runs the missing/negative-value SQL checks, AQI category label checks, duplicate-timestamp cleanup, PROC MEANS and the 6-hourly filter. Data: a 16-row-per-year sample CSV written by autoexec.sas with the repo's column layout; libname path redirected to the working directory; options validvarname=any added for the name-literal renames. The missing-data PROC FREQ/PROC PRINT block is not part of this bundle."
+}

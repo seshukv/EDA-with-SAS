@@ -1,0 +1,96 @@
+                                                   The Jenner System                15:20 Sunday, December 6, 2026     1
+
+missing_values
+--------------
+             1
+                                           Accuracy check for master Data set       15:20 Sunday, December 6, 2026     2
+
+           Variable       Label                    Mean         Std Dev         Minimum         Maximum     N
+           --------------------------------------------------------------------------------------------------
+           Year                            2018.5263158       1.7063218    2016.0000000    2021.0000000    95
+           Month                              1.5052632       0.5026247       1.0000000       2.0000000    95
+           Day                                1.5052632       0.5026247       1.0000000       2.0000000    95
+           Hour                               9.0315789       6.7720524       0.0000000      18.0000000    95
+           NowCastConc    NowCast Conc.      24.3852632      16.5046993       0.2000000      54.5000000    95
+           AQI                               73.5473684      41.8672594       0.0000000     150.0000000    95
+           RawConc        Raw Conc.          19.5115789      13.1990398       0.2000000      43.6000000    95
+           --------------------------------------------------------------------------------------------------
+
+                                           Accuracy check for master Data set       15:20 Sunday, December 6, 2026     3
+
+negative_values
+---------------
+              0
+                                           Accuracy check for master Data set       15:20 Sunday, December 6, 2026     4
+
+                                      Selection Method  Systematic Random Sampling
+                                      Strata Variable   Month                     
+
+                                           Input Data Set       AAC_MASTER  
+                                           Random Number Seed   103         
+                                           Stratum Sample Size  4           
+                                           Number of Strata     2           
+                                           Total Sample Size    8           
+                                           Output Data Set      AAC_SAMPLE16
+                                           Accuracy check for master Data set       15:20 Sunday, December 6, 2026     5
+
+                                      Selection Method  Systematic Random Sampling
+                                      Strata Variable   Month                     
+
+                                           Input Data Set       AAC_MASTER  
+                                           Random Number Seed   104         
+                                           Stratum Sample Size  4           
+                                           Number of Strata     2           
+                                           Total Sample Size    8           
+                                           Output Data Set      AAC_SAMPLE17
+                                           Accuracy check for master Data set       15:20 Sunday, December 6, 2026     6
+
+                                      Selection Method  Systematic Random Sampling
+                                      Strata Variable   Month                     
+
+                                           Input Data Set       AAC_MASTER  
+                                           Random Number Seed   105         
+                                           Stratum Sample Size  4           
+                                           Number of Strata     2           
+                                           Total Sample Size    8           
+                                           Output Data Set      AAC_SAMPLE18
+                                           Accuracy check for master Data set       15:20 Sunday, December 6, 2026     7
+
+                                      Selection Method  Systematic Random Sampling
+                                      Strata Variable   Month                     
+
+                                           Input Data Set       AAC_MASTER  
+                                           Random Number Seed   106         
+                                           Stratum Sample Size  4           
+                                           Number of Strata     2           
+                                           Total Sample Size    8           
+                                           Output Data Set      AAC_SAMPLE19
+                                           Accuracy check for master Data set       15:20 Sunday, December 6, 2026     8
+
+                                      Selection Method  Systematic Random Sampling
+                                      Strata Variable   Month                     
+
+                                           Input Data Set       AAC_MASTER  
+                                           Random Number Seed   107         
+                                           Stratum Sample Size  4           
+                                           Number of Strata     2           
+                                           Total Sample Size    8           
+                                           Output Data Set      AAC_SAMPLE20
+                                           Accuracy check for master Data set       15:20 Sunday, December 6, 2026     9
+
+                                      Selection Method  Systematic Random Sampling
+                                      Strata Variable   Month                     
+
+                                           Input Data Set       AAC_MASTER  
+                                           Random Number Seed   108         
+                                           Stratum Sample Size  4           
+                                           Number of Strata     2           
+                                           Total Sample Size    8           
+                                           Output Data Set      AAC_SAMPLE21
+                                           Accuracy check for master Data set       15:20 Sunday, December 6, 2026    10
+
+                                        Pearson Correlation Coefficients, N = 48
+
+                                                                  AQI
+
+                                                   Year       0.09169
