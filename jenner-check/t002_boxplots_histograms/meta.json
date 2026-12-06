@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_boxplots_histograms",
+  "source_file": "Code/EDA_code.sas",
+  "source_blob_sha": "78d700c1c644bc4de9a2829b5a91074798202fe6",
+  "source_commit": "c29f1728750b59f2ea88499e7400c251250fbf18",
+  "notes": "Same import and cleaning steps, followed by the monthly and yearly PROC SGPLOT boxplots and the per-year histograms with kernel density. Data: autoexec.sample CSVs; paths redirected. The DateLT regression scatterplots are not part of this bundle."
+}
